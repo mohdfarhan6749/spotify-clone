@@ -1,0 +1,155 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: antiquewhite;
+  font-family: 'Varela Round', sans-serif;
+}
+
+
+nav ul {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  height: 65px;
+  background-color: black;
+  color: white;
+}
+nav ul li {
+  padding: 0 12px;
+}
+.brand img {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  margin-right: 8px;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  font-weight: bolder;
+  font-size: 1.3rem;
+}
+
+
+.container {
+  min-height: 72vh;
+  background-color: black;
+  color: white;
+  width: 80%;
+  margin: 23px auto;
+  border-radius: 12px;
+  padding: 34px;
+  background-image: url(bg.jpg);
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+
+.songlist {
+  max-height: 400px;
+  overflow-y: auto;
+  padding-right: 8px;
+}
+.songItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: white;
+  color: black;
+  margin: 12px 0;
+  padding: 8px 15px;
+  border-radius: 34px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+.songItem img {
+  height: 50px;
+  width: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 15px;
+}
+.songDetails {
+  flex: 1;
+}
+.songName {
+  font-size: 16px;
+  font-weight: 500;
+}
+.timestamp {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+
+.songlist::-webkit-scrollbar {
+  width: 6px;
+}
+.songlist::-webkit-scrollbar-thumb {
+  background: #1db954;
+  border-radius: 10px;
+}
+.songlist::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+
+#searchBox {
+    width: 100%;
+    padding: 8px 12px;
+    border-radius: 12px;
+    border: none;
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+#searchBox:focus {
+    outline: none;
+    box-shadow: 0 0 5px #1db954;
+}
+
+
+.bottom {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: rgba(0,0,0,0.85);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding-bottom: 8px;
+}
+.icons {
+  margin-top: 10px;
+  cursor: pointer;
+}
+#myprogressBar {
+  width: 80vw;
+}
+.songInfo {
+  margin-top: 6px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+#gif {
+  opacity: 0;
+  transition: opacity 0.3s ease-in;
+}
+
+
+#timeBar {
+  width: 80vw;
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  color: #1db954;
+  margin-top: 4px;
+}

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spotify Clone</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://kit.fontawesome.com/9f9a07aece.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <ul>
+      <li class="brand"><img src="logo.png" alt="Spotify"> Spotify</li>
+      <li>Home</li>
+      <li>About</li>
+    </ul>
+  </nav>
+
+  <!-- Container -->
+  <div class="container">
+    <div class="songlist">
+      <h1>Best of NCS - No Copyright Sounds</h1>
+
+      <!-- Search Box -->
+      <input type="text" id="searchBox" placeholder="Search for songs..." autocomplete="off">
+
+      <div class="songItemContainer">
+        <!-- Songs dynamically JS se load honge -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Bottom Player -->
+  <div class="bottom">
+    <input type="range" name="range" id="myprogressBar" min="0" value="0" max="100">
+    
+    <!-- Live time below progress bar -->
+    <div id="timeBar">
+        <span id="currentTime">0:00</span> / <span id="totalTime">0:00</span>
+    </div>
+    
+    <div class="icons">
+      <i class="fa-solid fa-backward-step" id="previous"></i>
+      <i class="fa-solid fa-play" id="masterplay"></i>
+      <i class="fa-solid fa-forward-step" id="next"></i>
+    </div>
+    <div class="songInfo">
+      <img src="music.gif" width="42px" alt="" id="gif"> 
+      <span id="currentSongName">Afusic - Pal Pal</span>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
